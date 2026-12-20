@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us - Speed Motors</title>
+<style>
+body{font-family:Arial;margin:0;background:#f4f4f4;color:#222}
+header,footer{background:#111;color:white;text-align:center;padding:25px}
+nav{background:#222;text-align:center;padding:15px}
+nav a{color:white;text-decoration:none;margin:12px}
+.container{max-width:550px;margin:35px auto;background:white;padding:30px;border-radius:10px;box-shadow:0 2px 8px #ccc}
+input,textarea{width:100%;padding:12px;margin:10px 0;border:1px solid #ccc;border-radius:5px;box-sizing:border-box}
+button{background:#f28c00;color:white;padding:13px 25px;border:0;border-radius:5px;cursor:pointer}
+h2{color:#e87500}
+@media(max-width:600px){nav a{display:inline-block;margin:7px}.container{margin:15px}}
+</style>
+</head>
+<body>
+<header>
+<h1>SPEED MOTORS</h1>
+<p>We Would Love to Hear From You</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="bikes.html">Bikes</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+<div class="container">
+<h2>Contact Us</h2>
+<p>Send us your questions or inquiries.</p>
+<form onsubmit="event.preventDefault();alert('Thank you! Your message has been received.');this.reset();">
+<label>Your Name</label>
+<input type="text" placeholder="Enter your name" required>
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email" required>
+<label>Subject</label>
+<input type="text" placeholder="Enter subject" required>
+<label>Your Message</label>
+<textarea rows="5" placeholder="Write your message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+<footer>
+<p>© 2026 Speed Motors. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
